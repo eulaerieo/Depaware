@@ -73,7 +73,7 @@ func Main() {
 	}
 	if *dumpSrc {
 		if *check || *update {
-			log.Fatalf("-check and -update can't be use with -dumpsrc")
+			log.Fatalf("-check and -update can't be used with -dumpsrc")
 		}
 	}
 	if *check && *update {
